@@ -1,0 +1,27 @@
+# 分析レポート（ユーザーデータ）
+reports/
+uploads/
+
+# ルートの生成済みレポートファイル
+ads-audit-report-*.html
+ads-audit-report-*.md
+ads-audit-summary-*.md
+polaris-audit-data.json
+web_app_result.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+*.egg
+
+# macOS
+.DS_Store
+.playwright-mcp/
+
+# Vercel
+.vercel/
+
+# agents（空ディレクトリ）
+agents/
